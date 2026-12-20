@@ -14,7 +14,8 @@
     "dev": "concurrently -n api,web -c blue,magenta \"npm run dev -w @healthy-studio/server\" \"npm run dev -w @healthy-studio/web\"",
     "build": "npm run build -w @healthy-studio/web && npm run build -w @healthy-studio/server",
     "start": "npm run start -w @healthy-studio/server",
-    "typecheck": "npm run typecheck --workspaces --if-present"
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test -w @healthy-studio/server"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

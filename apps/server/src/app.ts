@@ -4,6 +4,7 @@ import express from 'express';
 import { config } from './config.js';
 import { apiNotFound, errorHandler } from './middleware/error-handler.js';
 import { healthRouter } from './modules/health/health.routes.js';
+import { mediaRouter } from './modules/media/media.routes.js';
 
 export function createApp(): express.Express {
   const app = express();
@@ -13,6 +14,7 @@ export function createApp(): express.Express {
 
   const api = express.Router();
   api.use('/health', healthRouter);
+  api.use('/media', mediaRouter);
   api.use(apiNotFound);
   app.use('/api', api);
 
